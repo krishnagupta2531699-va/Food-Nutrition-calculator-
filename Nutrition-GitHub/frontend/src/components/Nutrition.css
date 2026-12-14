@@ -1,0 +1,189 @@
+.metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.metric {
+  font-weight: 750;
+}
+.metric b {
+  background: color-mix(in srgb, var(--accent) 13%, var(--card));
+  color: var(--accent);
+}
+.metric em {
+  margin-left: auto;
+  font-style: normal;
+  font-size: 12px;
+  color: var(--muted);
+}
+.number {
+  font-size: clamp(23px, 2vw, 34px);
+  letter-spacing: -1px;
+  font-weight: 800;
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+.number span {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.track {
+  height: 7px;
+  background: var(--bg);
+  border-radius: 9px;
+  overflow: hidden;
+}
+.track div {
+  background: var(--accent);
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.5s;
+}
+.metric p {
+  margin: 12px 0 0;
+}
+.photo {
+  background: url(../assets/foods.png);
+  background-size: 200% 300%;
+  aspect-ratio: 1.53;
+  border-radius: 12px;
+}
+.photo.custom {
+  background: var(--soft);
+  color: var(--green);
+  display: grid;
+  place-items: center;
+}
+.photo.custom svg {
+  width: 40%;
+  height: 40%;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 12px 15px 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+th {
+  color: var(--muted);
+  font-weight: 600;
+  padding-top: 20px;
+}
+td:first-child {
+  white-space: normal;
+  min-width: 170px;
+  max-width: 310px;
+  font-weight: 800;
+}
+td small {
+  font-weight: 500;
+  color: var(--muted);
+}
+td .photo {
+  width: 53px;
+  flex: none;
+  border-radius: 9px;
+}
+tfoot {
+  font-weight: 800;
+}
+.danger {
+  color: #df5757;
+}
+@media (max-width: 1120px) {
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .metric {
+    padding: 13px;
+    font-size: 12px;
+  }
+  .metric .row {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .metric b {
+    height: 25px;
+    width: 25px;
+    border-radius: 8px;
+  }
+  .metric svg {
+    width: 16px;
+  }
+  .metric em {
+    font-size: 10px;
+  }
+  .number span {
+    display: block;
+    font-size: 12px;
+  }
+  .number {
+    margin: 9px 0;
+  }
+  .metrics {
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 720px) {
+  .log table,
+  .log tbody,
+  .log tr,
+  .log tfoot {
+    display: block;
+  }
+  .log thead {
+    display: none;
+  }
+  .log tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+    gap: 6px;
+  }
+  .log td {
+    border: 0;
+    padding: 0;
+    white-space: normal;
+    min-width: 0;
+  }
+  .log td:first-child {
+    grid-column: 1/-1;
+  }
+  .log td:before {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .log td:nth-child(2):before {
+    content: "Quantity";
+  }
+  .log td:nth-child(3):before {
+    content: "Calories";
+  }
+  .log td:nth-child(4):before {
+    content: "Protein";
+  }
+  .log td:nth-child(5):before {
+    content: "Carbs";
+  }
+  .log td:nth-child(6):before {
+    content: "Fats";
+  }
+  .log td:last-child .row {
+    justify-content: flex-end;
+  }
+}

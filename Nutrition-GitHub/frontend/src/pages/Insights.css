@@ -1,0 +1,63 @@
+@media print {
+  aside,
+  header,
+  .actions,
+  .toast,
+  .photo {
+    display: none !important;
+  }
+  .workspace {
+    margin: 0;
+  }
+  .shell {
+    --bg: white;
+    --ink: black;
+    --muted: #333;
+    --card: white;
+    color-scheme: light;
+  }
+  main {
+    padding: 0;
+    animation: none;
+  }
+  .card,
+  tr {
+    break-inside: avoid;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .scroll {
+    overflow: visible;
+  }
+  table {
+    font-size: 11px;
+    white-space: normal;
+  }
+  td:first-child {
+    min-width: 0;
+  }
+  th,
+  td {
+    padding: 6px;
+  }
+  * {
+    print-color-adjust: exact;
+  }
+}
+@media print {
+  .log td:first-child .row {
+    display: block;
+    overflow-wrap: anywhere;
+  }
+  .log td:first-child small {
+    display: block;
+  }
+  .log table {
+    table-layout: fixed;
+  }
+  .log td,
+  .log th {
+    overflow-wrap: anywhere;
+  }
+}

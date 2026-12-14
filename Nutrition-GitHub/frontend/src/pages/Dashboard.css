@@ -1,0 +1,65 @@
+.hero {
+  border-radius: 22px;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #dff6e7;
+  color: #103f32;
+  padding: clamp(24px, 2.4vw, 42px);
+}
+.hero:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 39%;
+  background: url(../assets/hero.png) center 48% / cover;
+  mask-image: linear-gradient(90deg, transparent, #000 33%);
+  z-index: -1;
+}
+.hero p {
+  color: #3f665b;
+  margin: 9px 0 22px;
+  max-width: 50%;
+  font-weight: 550;
+}
+.hero .alt {
+  color: #11634e;
+  background: white;
+  border-color: #cde9d9;
+}
+.charts {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+}
+@media (max-width: 1150px) {
+  .charts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 780px) {
+  .charts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .hero {
+    padding: 20px 16px;
+  }
+  .hero:before {
+    left: 50%;
+    background-position: 46% center;
+    mask-image: linear-gradient(90deg, transparent, #000 48%);
+  }
+  .hero p {
+    font-size: 13px;
+    max-width: 55%;
+  }
+  .hero h1 {
+    max-width: 52%;
+  }
+  .hero .btn {
+    font-size: 12px;
+    padding: 9px 11px;
+  }
+  .hero .actions {
+    gap: 6px;
+  }
+}

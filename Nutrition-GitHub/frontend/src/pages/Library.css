@@ -1,0 +1,34 @@
+.library,
+.benefits {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.library .photo,
+.preview .photo {
+  margin-bottom: 16px;
+}
+.library .row,
+.preview .row,
+.summary .row {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.library .btn {
+  width: 100%;
+  margin-top: 14px;
+}
+.actions input[type="search"] {
+  flex: 1;
+  min-width: 180px;
+}
+@media (max-width: 1050px) {
+  .library,
+  .benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 570px) {
+  .library,
+  .benefits {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

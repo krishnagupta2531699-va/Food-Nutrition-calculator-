@@ -1,0 +1,71 @@
+.recharts-cartesian-axis-tick-value {
+  fill: var(--muted);
+  font-size: 12px;
+}
+.charts select,
+.pair section select {
+  padding: 7px;
+  font-size: 12px;
+}
+.charts p,
+.pair section p {
+  font-size: 13px;
+}
+.donut {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 14px;
+}
+.ring {
+  position: relative;
+  flex: 1;
+  max-width: 220px;
+  min-width: 0;
+}
+.ring strong {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+  font-size: 20px;
+  letter-spacing: -0.7px;
+}
+.recharts-tooltip-wrapper {
+  z-index: 2;
+}
+.legend {
+  min-width: 132px;
+  font-size: 13px;
+}
+.legend .row {
+  margin: 18px 0;
+}
+.legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+@media (min-width: 781px) and (max-width: 1120px), (max-width: 430px) {
+  .charts .donut,
+  .donut {
+    flex-direction: column;
+    gap: 0;
+  }
+  .ring {
+    width: 100%;
+  }
+  .legend {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .legend .row {
+    margin: 0;
+    gap: 4px;
+    font-size: 11px;
+  }
+}
