@@ -1,8 +1,11 @@
-# Food Nutrition Calculator — ONE combined Java project
+# How to run
 
-This is your original Evaluation 1 project **extended** with MySQL JDBC,
-Stream API, daily goals, saved consumption history and CSV export.
-**Only `Main.java` starts the application. There is no second main class.**
+####
+ cd src
+javac -cp ".;../lib/*" *.java
+java -cp ".;../lib/*" Main
+
+
 
 ## What stayed the same
 
