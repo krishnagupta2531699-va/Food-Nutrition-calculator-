@@ -7,6 +7,9 @@ java -cp ".;../lib/*" Main
 
 
 
+git add .
+git commit -m "Updated project"
+git push origin main
 ## What stayed the same
 
 The following SIX original Java files are byte-for-byte identical to the improved Evaluation 1 ZIP:
