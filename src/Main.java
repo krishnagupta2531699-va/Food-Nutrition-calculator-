@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 import java.sql.SQLException;
-
+// hi
 // The same Food Nutrition Calculator from Evaluation 1, extended with MySQL.
 // Run only Main.java. The old food, nutrition and thread classes are reused.
 public class Main {
