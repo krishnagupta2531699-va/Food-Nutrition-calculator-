@@ -7,7 +7,7 @@ The application uses React.js for the frontend, Core Java for the backend and My
 ---
 
 ## 1. Technology Stack
-//hiiiii
+
 ### Frontend
 
 | Technology | Purpose |
